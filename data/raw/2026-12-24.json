@@ -1,0 +1,94 @@
+{
+  "window": {
+    "start": "2026-12-23T14:40:05.361289+08:00",
+    "end": "2026-12-24T14:51:02.513558+08:00"
+  },
+  "fetched_count": 4,
+  "deduplicated_count": 3,
+  "new_count": 3,
+  "papers": [
+    {
+      "arxiv_id": "2612.39541v1",
+      "title_en": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
+      "abstract_en": "Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive multi-turn simulations diverge once two agents respond differently, preventing matched turn-level comparisons. We present NextDuplex, a three-tier benchmark for Chinese contact-center voice agents. Tier P1 benchmarks nine standalone tasks spanning target-speaker voice activity detection (VAD), automatic speech recognition (ASR), causal stereo turn control, audio and reference-text knowledge-base (KB) retrieval, text-based tool calling, and post-call form extraction and disposition classification. Tier P2 uses 300 fixed-prefix, two-track audio probes across Pause & Turn-End, Overlap & Barge-In, and Tool & KB Grounding suites under a unified 1.5 s real-time telephony budget to compare live decisions under identical context. Tier P3 evaluates 120 multi-turn episodes (five domains x six archetypes x four controlled stress variants) in a three-view sandbox pairing an empirical caller simulator, a virtual user phone, and four-gate verification (State, Safety, Stream, and Speech gates) across cascaded (P1-P3), end-to-end speech (P2-P3), and specialized full-duplex voice agents. Across 30+ P1 models and 3,240 live P2/P3 trials, we release de-identified P1 splits and standardized, oracle-verified P2/P3 suites that expose the telephony latency-reliability-duplex trade-off.",
+      "authors": [
+        "NextDuplex Team",
+        "Zheqian Chen",
+        "Jiaqiang Hong",
+        "Zhicheng Huang",
+        "Xinghua Jiang",
+        "Yuanyang Jin",
+        "Dongsen Liu",
+        "Qing Sun",
+        "Sitao Tan",
+        "Chenye Wang",
+        "Zetian Wang",
+        "Xi Wu",
+        "Luyao Yin",
+        "Yue Yuan",
+        "Zheyu Zhang",
+        "Wangda Zhu"
+      ],
+      "affiliations": [],
+      "arxiv_url": "https://arxiv.org/abs/2612.39541v1",
+      "primary_category": "cs.SD",
+      "source_categories": [
+        "cs.AI",
+        "cs.SD"
+      ],
+      "published": "2026-12-23T17:16:22Z",
+      "updated": "2026-12-23T17:16:22Z"
+    },
+    {
+      "arxiv_id": "2612.39586v1",
+      "title_en": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+      "abstract_en": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block. When a speaker is far from the microphone, or speaking in a noisy environment, subtle acoustic features are important for recognizing the speech. We show that these frame-level acoustic features are, on average, harder to predict from the last encoder block than from the first. To address this, we propose Deep Cross-Layer Attention (DCA) to give later blocks access to speech features from earlier blocks. We also introduce Looping to repeat the last few encoder blocks when the model is uncertain about its predictions. We apply our method to eight open-weight speech recognition models: Whisper-v3-Turbo, Distil-Whisper-3.5, Parakeet-TDT-0.6B, Qwen3-ASR-0.6B, Cohere-Transcribe-2.0, Musci-Qwen-2B, TheStageAI's Whisper-Turbo and Oruk-Fourier-2B. We evaluate these models on ten public test sets from the Hugging Face OpenASR benchmark. On the seven standard test sets, our selected configurations reduce the average word error rate (WER) by 0.14 to 2.66 percentage points for six of the eight models. On far-field speech from Treble10 with added background noise at a signal-to-noise ratio of 5 dB, WER decreases for all eight models, with an average reduction of 2.72 percentage points.",
+      "authors": [
+        "Amit Kumar Singh Yadav",
+        "Kratika Bhagtani",
+        "Robert Xu"
+      ],
+      "affiliations": [],
+      "arxiv_url": "https://arxiv.org/abs/2612.39586v1",
+      "primary_category": "eess.AS",
+      "source_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.SD",
+        "eess.AS"
+      ],
+      "published": "2026-12-23T17:37:18Z",
+      "updated": "2026-12-23T17:37:18Z"
+    },
+    {
+      "arxiv_id": "2612.39660v1",
+      "title_en": "Interpretable Speaker Verification via a Structured Speaker World Model",
+      "abstract_en": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or acoustic condition while holding the other factors fixed. A layer-wise analysis of WavLM-large first reveals substantial variation in speaker discriminability, with layer 2 yielding 4.04% EER compared with 13.50% at the final layer. Post-hoc probes show particularly strong speaker separation: the speaker state achieves 99.9% speaker-probe accuracy with nearly zero probe-accessible phonetic and environment information, while content and environment remain partially entangled. Controlled-pair regularization reduces LibriSpeech EER from 1.18% to 0.55%. Moreover, the learned speaker-state prediction residual transfers to zero-shot speaker change detection (SCD), achieving 0.451 F1 on the AMI test set with a 0.5 s collar, compared with 0.340 for a matched embedding-based signal. These results show that structured predictive modeling with controlled factor variation can expose differentiated latent structure, improve speaker verification, and provide reusable speaker dynamics.",
+      "authors": [
+        "Yang Liu",
+        "Florian Pinel",
+        "Li Wan",
+        "Ming Sun",
+        "Ankur Bansal",
+        "Surya Appini",
+        "Yiteng Huang",
+        "Yong Xu",
+        "Yangyang Shi",
+        "Saurabh Adya",
+        "Florian Metze",
+        "Ahmed Aly"
+      ],
+      "affiliations": [],
+      "arxiv_url": "https://arxiv.org/abs/2612.39660v1",
+      "primary_category": "cs.SD",
+      "source_categories": [
+        "cs.CL",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "published": "2026-12-23T18:17:13Z",
+      "updated": "2026-12-23T18:17:13Z"
+    }
+  ]
+}
